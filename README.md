@@ -6,6 +6,7 @@ A growing collection of practical, self-contained AI agents auditing agentic AI 
 
 | Agent | What it flags | Tested |
 | --- | --- | --- |
+| [AgentConversationTurnLimitAudit](AgentConversationTurnLimitAudit/) | Flags agent conversations that exceed the configured maximum turn count without resolution | Yes |
 | [AgentToolPermissionScopeAudit](AgentToolPermissionScopeAudit/) | Flags agents granted more tool permission scopes than the configured maximum, widening the blast radius of a compromise | Yes |
 | [AgentOutputTokenBudgetAudit](AgentOutputTokenBudgetAudit/) | Flags agent responses whose output token count exceeds the configured per-turn budget | Yes |
 | [AgentPromptInjectionScoreAudit](AgentPromptInjectionScoreAudit/) | Flags agent inputs whose prompt-injection risk score exceeds the configured threshold before tool execution | Yes |
