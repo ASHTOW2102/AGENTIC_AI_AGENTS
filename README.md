@@ -6,6 +6,7 @@ A growing collection of practical, self-contained AI agents auditing agentic AI 
 
 | Agent | What it flags | Tested |
 | --- | --- | --- |
+| [AgentRecursionDepthAudit](AgentRecursionDepthAudit/) | Flags agent task delegation chains that recurse deeper than the configured safe depth | Yes |
 | [AgentContextWindowOverflowAudit](AgentContextWindowOverflowAudit/) | Flags agent sessions whose context token usage exceeds the model's context window limit | Yes |
 | [AgentToolCallRateLimitAudit](AgentToolCallRateLimitAudit/) | Flags agents issuing tool calls faster than the configured rate limit, risking runaway loops | Yes |
 
