@@ -6,6 +6,7 @@ A growing collection of practical, self-contained AI agents auditing agentic AI 
 
 | Agent | What it flags | Tested |
 | --- | --- | --- |
+| [AgentToolPermissionScopeAudit](AgentToolPermissionScopeAudit/) | Flags agents granted more tool permission scopes than the configured maximum, widening the blast radius of a compromise | Yes |
 | [AgentOutputTokenBudgetAudit](AgentOutputTokenBudgetAudit/) | Flags agent responses whose output token count exceeds the configured per-turn budget | Yes |
 | [AgentPromptInjectionScoreAudit](AgentPromptInjectionScoreAudit/) | Flags agent inputs whose prompt-injection risk score exceeds the configured threshold before tool execution | Yes |
 | [AgentSubagentSpawnRateAudit](AgentSubagentSpawnRateAudit/) | Flags orchestrators spawning more concurrent subagents than the configured maximum, risking resource exhaustion | Yes |
