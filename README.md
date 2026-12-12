@@ -6,6 +6,7 @@ A growing collection of practical, self-contained AI agents auditing agentic AI 
 
 | Agent | What it flags | Tested |
 | --- | --- | --- |
+| [AgentOutputTokenBudgetAudit](AgentOutputTokenBudgetAudit/) | Flags agent responses whose output token count exceeds the configured per-turn budget | Yes |
 | [AgentPromptInjectionScoreAudit](AgentPromptInjectionScoreAudit/) | Flags agent inputs whose prompt-injection risk score exceeds the configured threshold before tool execution | Yes |
 | [AgentSubagentSpawnRateAudit](AgentSubagentSpawnRateAudit/) | Flags orchestrators spawning more concurrent subagents than the configured maximum, risking resource exhaustion | Yes |
 | [AgentOrchestratorQueueDepthAudit](AgentOrchestratorQueueDepthAudit/) | Flags multi-agent orchestrators whose task queue depth exceeds the configured maximum, risking backlog collapse | Yes |
