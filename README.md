@@ -6,6 +6,7 @@ A growing collection of practical, self-contained AI agents auditing agentic AI 
 
 | Agent | What it flags | Tested |
 | --- | --- | --- |
+| [AgentToolErrorRateAudit](AgentToolErrorRateAudit/) | Flags agents whose tool-call error rate exceeds the configured threshold, signaling a broken tool integration | Yes |
 | [AgentPlanningStepCountAudit](AgentPlanningStepCountAudit/) | Flags agent planning loops that generate more steps than the configured maximum, risking runaway planning | Yes |
 | [AgentCostPerTaskAudit](AgentCostPerTaskAudit/) | Flags agent tasks whose accumulated model and tool cost exceeds the configured per-task budget | Yes |
 | [AgentRetryStormAudit](AgentRetryStormAudit/) | Flags agent tool calls that have retried more times than the configured maximum, signaling a retry storm | Yes |
