@@ -6,6 +6,7 @@ A growing collection of practical, self-contained AI agents auditing agentic AI 
 
 | Agent | What it flags | Tested |
 | --- | --- | --- |
+| [AgentRetryStormAudit](AgentRetryStormAudit/) | Flags agent tool calls that have retried more times than the configured maximum, signaling a retry storm | Yes |
 | [AgentHandoffLatencyAudit](AgentHandoffLatencyAudit/) | Flags multi-agent handoffs whose latency exceeds the configured maximum, stalling the workflow | Yes |
 | [AgentMemoryLeakGrowthAudit](AgentMemoryLeakGrowthAudit/) | Flags long-running agent processes whose memory usage has grown past the configured limit | Yes |
 | [AgentRecursionDepthAudit](AgentRecursionDepthAudit/) | Flags agent task delegation chains that recurse deeper than the configured safe depth | Yes |
